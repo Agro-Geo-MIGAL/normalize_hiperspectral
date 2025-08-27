@@ -1,0 +1,2 @@
+P:\Amots\hyperspectral_data\normalize_all\sample\avocado_sample\normalized\kfar_hanasi_hyper_fl2_20230731_132644-rect_geo.tif
+P:\Amots\hyperspectral_data\normalize_all\sample\avocado_sample\normalized\kfar_hanasi_hyper_fl3_20230731_132737-rect_geo.tif

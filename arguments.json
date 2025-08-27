@@ -1,0 +1,11 @@
+{
+     "reflect_read_xl_file": "*.xlsx",
+     "reflect_read_1st_cell": "D2",
+     "OEM_targets_dir": "C:\\Users\\amots\\source\\hyper-spectral\\targets",
+     "OEM_data_1st_cell": "B2",
+     "band_count": 224,
+     "norm_sub_dir": "normalized",
+     "dir_list_file": "tiff-dirs.txt",
+     "no data value" : 2,
+     "memory limit": 2
+}

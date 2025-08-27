@@ -1,0 +1,8 @@
+{
+    "x-step": 10,
+    "y-step": 10,
+    "z-step": 10,
+    "min-wl": 400,
+    "max-wl": 1000,
+    "out-path": "output"
+}
